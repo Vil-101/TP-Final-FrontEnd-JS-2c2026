@@ -240,7 +240,7 @@ h1 {
   padding: 3rem;
   border-radius: 1rem;
 
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* sutil */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
 .grupo-input {
@@ -276,7 +276,7 @@ h1 {
     object-fit: cover
 }
 /* -------------------------------------------------------------------------- */
-/*                              👉Nuevo: Carrito                              */
+/*                                       Carrito                              */
 /* -------------------------------------------------------------------------- */
 .mensaje-carrito-vacio {
   font-size: 2.5rem;
@@ -285,6 +285,10 @@ h1 {
 }
 .acciones-carrito {
   margin-top: 2rem;
+}
+
+.contenedor-tarjetas{
+    color: #2d3877
 }
 
 /* -------------------------------------------------------------------------- */
