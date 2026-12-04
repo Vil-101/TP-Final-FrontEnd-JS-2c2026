@@ -1,0 +1,24 @@
+[
+  { 
+    "id": "1", 
+    "nombre": "Cartera Pequeña", 
+    "img": "img/carterita.webp", 
+    "precio": 10000
+  },
+  { 
+    "id": "2",
+    "nombre": "Cartera Mediana",
+    "img": "img/cartera-mediana.webp",
+    "precio": 15000
+},
+  { "id": "3",
+  "nombre": "Cartera Grande",
+  "img": "img/cartera-grande.webp",
+  "precio": 20000
+},
+  { "id": "4",
+  "nombre": "Cartera de Mano", 
+  "img": "img/cartera-de-mano.webp",
+  "precio": 5000
+}
+]
